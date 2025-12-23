@@ -78,8 +78,7 @@ src/
 ## 📌 How to Run Locally
 
 ```bash
-git clone https://github.com/ShivamMishraa25/shoppyglobe.git
-cd shoppyglobe
+
 npm install
 npm start
 ```
@@ -90,4 +89,4 @@ npm start
 
 This project is open source and free to use.
 
-## GitHub Repository Link: https://github.com/ShivamMishraa25/shoppyglobe 
+## https://github.com/RaviShankar-rs26/ShoppyGlobe-E-commerce- 
