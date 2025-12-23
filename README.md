@@ -78,7 +78,7 @@ src/
 ## 📌 How to Run Locally
 
 ```bash
-
+https://github.com/RaviShankar-rs26/ShoppyGlobe-E-commerce-.git
 npm install
 npm start
 ```
